@@ -1,0 +1,16 @@
+{
+  "version": "0.1",
+  "nouveautes": [
+    "Première version de SIG Outils.",
+    "Préparation PC : installation de 7-Zip, Chrome, LibreOffice et VLC via Ninite.",
+    "Windows Update lancé en parallèle, sur le côté de l'écran.",
+    "Edge retiré du bureau et de la barre des tâches.",
+    "Chrome, LibreOffice et VLC épinglés et placés en haut à droite du bureau.",
+    "Raccourcis ASSISTANCE et Éteindre ajoutés en haut à droite du bureau.",
+    "Premier lancement de LibreOffice, VLC et Chrome préparé pour le client.",
+    "Barre de progression en haut de l'écran.",
+    "Paramètres : thème clair ou sombre et options de préparation.",
+    "Vérification et installation des mises à jour."
+  ],
+  "sha256": "c60404423f20237a967360bc9e15259621e28319009c23110764c1f53595bb7a"
+}
