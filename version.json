@@ -1,16 +1,14 @@
 {
-  "version": "0.4",
+  "version": "0.5",
   "nouveautes": [
-    "Installation bien plus rapide : téléchargements officiels en parallèle (Ninite en secours).",
-    "Adobe Acrobat Reader installé, prêt à l'emploi et lecteur PDF par défaut.",
-    "Chrome entièrement automatique : sans compte, Google, navigateur par défaut.",
-    "Bureau rangé d'un coup : logiciels à gauche, ASSISTANCE et Éteindre à droite.",
-    "Microsoft Store gardé, ouvert en bas à droite pour ses mises à jour ; Windows Update en haut à gauche.",
-    "Panneau qui se range en haut d'un clic à côté, résumé et journal à 100 %, pourcentage fluide.",
-    "Bouton rouge « Annuler la préparation » à maintenir 3 secondes : tout est remis comme avant.",
-    "Correction du blocage en fin de préparation.",
-    "Clé USB rangée : dossiers Journal, Ressources et Configuration ; un compte rendu clair par PC.",
-    "Démarrage, fermeture et transitions retravaillés."
+    "Préparation environ deux fois plus rapide : installations en parallèle, réglages dès chaque installation.",
+    "La souris bouge et clique toute seule, de façon visible, pour les réglages Windows.",
+    "Pause automatique si le technicien reprend la souris ou le clavier, reprise seule après 3 s de calme.",
+    "Bouton rouge « Maintenir pour annuler » pendant la préparation : arrêt et retour complet à l'état d'origine.",
+    "ASSISTANCE et Éteindre toujours placés en haut à droite (recherchés partout, ou récupérés automatiquement).",
+    "Edge retiré de la barre des tâches pour de bon.",
+    "Chrome et Acrobat par défaut : clic automatique, sinon appliqué au prochain redémarrage.",
+    "Menu bleu sans cadre autour, crédits en français."
   ],
-  "sha256": "da71081681efd91c799b42e28ada28f4b83c5375b258bee9e810b87dcff14d49"
+  "sha256": "841c525f9a3fe0121ea9595d60938511ca7b8bde4f589706c3ac4f6c59e321ae"
 }
