@@ -1,18 +1,10 @@
 {
-  "version": "0.2",
+  "version": "0.3",
   "nouveautes": [
-    "Écran de démarrage animé avec le logo SIG.",
-    "Nouveau panneau de préparation : il descend du haut de l'écran et remonte à la fin.",
-    "Informations du PC pendant la préparation : Windows, matériel, stockage, réseau, batterie, mises à jour.",
-    "Bouton « Terminer » à 100 % et résumé de chaque étape.",
-    "Nouvelle fenêtre sans barre Windows : boutons Réduire et Fermer intégrés, taille fixe.",
-    "Menu arrondi et finitions de l'interface.",
-    "Changement de thème fluide, sans clignotement.",
-    "Thème « Système » : suit le réglage clair ou sombre de Windows.",
-    "Paramètres détaillés : choix des logiciels, Windows Update, bureau, Chrome, son de fin.",
-    "Boutons pour ouvrir le dossier de l'application et réinitialiser les paramètres.",
-    "Fenêtre visible avec son icône dans Alt+Tab, y compris pendant la préparation.",
-    "Mises à jour vérifiées par empreinte SHA-256."
+    "Mention « Espace administrateur » dans le menu.",
+    "Paramètres en onglets, avec défilement fluide.",
+    "Nouveautés déplacées dans Paramètres.",
+    "Bouton Réparer à maintenir : réinstalle et remet tout à zéro."
   ],
-  "sha256": "a4a0da1acb4e98164dd65e3906a95c46cd777d3b80ff17ee7ef5151821b41a09"
+  "sha256": "247020fdeff5175e5303df6db45e947440c12c09ebcca6827ef2ba8461320139"
 }
