@@ -1,10 +1,8 @@
 {
-  "version": "0.6",
+  "version": "0.7",
   "nouveautes": [
-    "Téléchargements découpés en morceaux, depuis plusieurs serveurs à la fois : LibreOffice bien plus rapide.",
-    "VLC installé directement par Ninite.",
-    "Windows Update ouvert en bas à gauche.",
-    "Bouton d'annulation réduit à une petite icône (à maintenir 2 s)."
+    "ASSISTANCE et Éteindre garantis en haut à droite : recherchés sur toutes les clés et disques, sinon Éteindre est recréé et TeamViewer QuickSupport téléchargé depuis le site officiel.",
+    "Position des icônes vérifiée à l'écran, avec une deuxième méthode de placement en secours."
   ],
-  "sha256": "201aac746f3a58e0672217433f88bf2b5112f7687d9660ac11fa72e935239dfe"
+  "sha256": "61e56a3de3318c8a60920549b1f61d256aa44183640ffed3d806c160befa3fb9"
 }
