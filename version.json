@@ -1,8 +1,9 @@
 {
-  "version": "0.9",
+  "version": "0.10",
   "nouveautes": [
-    "Windows Update : la souris clique seule sur « Rechercher des mises à jour ».",
-    "Microsoft Store : clic sur « Obtenir les mises à jour », puis sur « Tout mettre à jour » dès qu'il est prêt (attente jusqu'à 2 minutes)."
+    "Calque bleu en direct : le robot dessine son trajet (flèche en pointillés), un viseur sur sa cible, un cadre autour du bouton, une traînée, des ondes au clic et le parcours numéroté des prochaines étapes.",
+    "Éteindre est maintenant à côté d'ASSISTANCE, en haut à droite, sur la même rangée. Le robot ne le survole plus jamais.",
+    "Barre réduite plus longue et plus basse, avec le compteur du temps écoulé (minutes et secondes) en haut à droite."
   ],
-  "sha256": "481d919ab01d96d542830acc7288c7078e684bdbe977a97653ed093b5ba07399"
+  "sha256": "0c5726f8ddde254797515be679c23c236750602bd368e1c26aebaa894e8d9bef"
 }
