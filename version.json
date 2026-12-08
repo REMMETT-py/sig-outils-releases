@@ -1,8 +1,10 @@
 {
-  "version": "0.7",
+  "version": "0.8",
   "nouveautes": [
-    "ASSISTANCE et Éteindre garantis en haut à droite : recherchés sur toutes les clés et disques, sinon Éteindre est recréé et TeamViewer QuickSupport téléchargé depuis le site officiel.",
-    "Position des icônes vérifiée à l'écran, avec une deuxième méthode de placement en secours."
+    "La souris montre tout en direct : Windows Update, Store, logiciels installés, icônes du bureau, barre des tâches, fenêtres ouvertes puis fermées.",
+    "Si la souris est déplacée : « Patientez, SIG Outils utilise la souris », puis elle revient seule après 2 s.",
+    "Écran final verrouillé : il reste au premier plan, écran assombri, jusqu'à « Terminer » ou « Annuler ».",
+    "Téléchargements encore plus rapides (12 morceaux en parallèle) et premiers lancements raccourcis."
   ],
-  "sha256": "61e56a3de3318c8a60920549b1f61d256aa44183640ffed3d806c160befa3fb9"
+  "sha256": "3435ccf0aa899a3a944009f67449f313eb03efbc4f1dc442e58aa8f1d1e432ef"
 }
