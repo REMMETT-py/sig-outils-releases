@@ -1,13 +1,7 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "nouveautes": [
-    "Nouvel outil « Fiches produits » : SIG Studio intégré (même mise en page, même fiche), sans Python, fiches gardées sur la clé USB, anciennes fiches reprises automatiquement.",
-    "Bouton « Redémarrer » sur l'écran final : Windows redémarre, puis SIG Outils revient sur ce même écran (Terminer, Annuler, journal).",
-    "Chrome et Acrobat sont ouverts et mis par défaut pendant que LibreOffice se télécharge encore : préparation nettement plus courte.",
-    "Clics du robot réparés (choix de Google dans Chrome, Paramètres Windows) : le calque bleu ne gêne plus.",
-    "Logiciels absents de la barre des tâches : le robot les épingle lui-même.",
-    "Plus de demande « Acrobat par défaut » à la fin ; VLC et Acrobat quittent le bureau à la fin, Chrome et LibreOffice remontent.",
-    "Calque bleu plus léger pour le PC, gestes de souris plus rapides, attentes raccourcies."
+    "Fiches produits : tous les champs (carte graphique, indice de réparabilité…) sont visibles d’un coup, en 2 colonnes, sans faire défiler."
   ],
-  "sha256": "86380bc103ea75a5c634176e3c1ee33208610b1c541ace3dfbce397a7fecd969"
+  "sha256": "fe8c2e5a844da211733de76281ed317a37a88b6e9d87071f067a785c5a0e8d9b"
 }
