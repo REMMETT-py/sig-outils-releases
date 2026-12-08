@@ -1,14 +1,10 @@
 {
-  "version": "0.5",
+  "version": "0.6",
   "nouveautes": [
-    "Préparation environ deux fois plus rapide : installations en parallèle, réglages dès chaque installation.",
-    "La souris bouge et clique toute seule, de façon visible, pour les réglages Windows.",
-    "Pause automatique si le technicien reprend la souris ou le clavier, reprise seule après 3 s de calme.",
-    "Bouton rouge « Maintenir pour annuler » pendant la préparation : arrêt et retour complet à l'état d'origine.",
-    "ASSISTANCE et Éteindre toujours placés en haut à droite (recherchés partout, ou récupérés automatiquement).",
-    "Edge retiré de la barre des tâches pour de bon.",
-    "Chrome et Acrobat par défaut : clic automatique, sinon appliqué au prochain redémarrage.",
-    "Menu bleu sans cadre autour, crédits en français."
+    "Téléchargements découpés en morceaux, depuis plusieurs serveurs à la fois : LibreOffice bien plus rapide.",
+    "VLC installé directement par Ninite.",
+    "Windows Update ouvert en bas à gauche.",
+    "Bouton d'annulation réduit à une petite icône (à maintenir 2 s)."
   ],
-  "sha256": "841c525f9a3fe0121ea9595d60938511ca7b8bde4f589706c3ac4f6c59e321ae"
+  "sha256": "201aac746f3a58e0672217433f88bf2b5112f7687d9660ac11fa72e935239dfe"
 }
