@@ -1,7 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "nouveautes": [
-    "Fiches produits : tous les champs (carte graphique, indice de réparabilité…) sont visibles d’un coup, en 2 colonnes, sans faire défiler."
+    "Sécurité : la signature numérique de chaque installateur est vérifiée avant de le lancer ; un fichier modifié est refusé.",
+    "Fiches produits : une fiche modifiée n’est plus jamais perdue, l’application propose de l’enregistrer avant de changer de fiche ou de fermer.",
+    "Fiches produits : changer de type de produit garde la marque, le modèle et les autres champs communs.",
+    "Fiches produits : enregistrement fiable sur toutes les clés USB (FAT32, exFAT) et A4 choisi sur l’imprimante sélectionnée.",
+    "Redémarrer : la reprise retrouve la clé même si sa lettre change, et ne reste jamais plus de 2 jours sur le PC du client.",
+    "Préparation : Chrome ou Acrobat ne peuvent plus s’ouvrir en boucle si leur premier lancement échoue pendant les téléchargements."
   ],
-  "sha256": "fe8c2e5a844da211733de76281ed317a37a88b6e9d87071f067a785c5a0e8d9b"
+  "sha256": "93d841ded17858c4a8a85055ba3f3d4aeea57f22836adbb323a48505486b77c7"
 }
