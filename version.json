@@ -1,10 +1,16 @@
 {
-  "version": "0.3",
+  "version": "0.4",
   "nouveautes": [
-    "Mention « Espace administrateur » dans le menu.",
-    "Paramètres en onglets, avec défilement fluide.",
-    "Nouveautés déplacées dans Paramètres.",
-    "Bouton Réparer à maintenir : réinstalle et remet tout à zéro."
+    "Installation bien plus rapide : téléchargements officiels en parallèle (Ninite en secours).",
+    "Adobe Acrobat Reader installé, prêt à l'emploi et lecteur PDF par défaut.",
+    "Chrome entièrement automatique : sans compte, Google, navigateur par défaut.",
+    "Bureau rangé d'un coup : logiciels à gauche, ASSISTANCE et Éteindre à droite.",
+    "Microsoft Store gardé, ouvert en bas à droite pour ses mises à jour ; Windows Update en haut à gauche.",
+    "Panneau qui se range en haut d'un clic à côté, résumé et journal à 100 %, pourcentage fluide.",
+    "Bouton rouge « Annuler la préparation » à maintenir 3 secondes : tout est remis comme avant.",
+    "Correction du blocage en fin de préparation.",
+    "Clé USB rangée : dossiers Journal, Ressources et Configuration ; un compte rendu clair par PC.",
+    "Démarrage, fermeture et transitions retravaillés."
   ],
-  "sha256": "247020fdeff5175e5303df6db45e947440c12c09ebcca6827ef2ba8461320139"
+  "sha256": "da71081681efd91c799b42e28ada28f4b83c5375b258bee9e810b87dcff14d49"
 }
