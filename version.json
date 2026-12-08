@@ -1,10 +1,8 @@
 {
-  "version": "0.8",
+  "version": "0.9",
   "nouveautes": [
-    "La souris montre tout en direct : Windows Update, Store, logiciels installés, icônes du bureau, barre des tâches, fenêtres ouvertes puis fermées.",
-    "Si la souris est déplacée : « Patientez, SIG Outils utilise la souris », puis elle revient seule après 2 s.",
-    "Écran final verrouillé : il reste au premier plan, écran assombri, jusqu'à « Terminer » ou « Annuler ».",
-    "Téléchargements encore plus rapides (12 morceaux en parallèle) et premiers lancements raccourcis."
+    "Windows Update : la souris clique seule sur « Rechercher des mises à jour ».",
+    "Microsoft Store : clic sur « Obtenir les mises à jour », puis sur « Tout mettre à jour » dès qu'il est prêt (attente jusqu'à 2 minutes)."
   ],
-  "sha256": "3435ccf0aa899a3a944009f67449f313eb03efbc4f1dc442e58aa8f1d1e432ef"
+  "sha256": "481d919ab01d96d542830acc7288c7078e684bdbe977a97653ed093b5ba07399"
 }
