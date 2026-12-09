@@ -1,12 +1,15 @@
 {
-  "version": "2.0",
+  "version": "2.1",
   "nouveautes": [
-    "Nouvel accueil : Préparation PC à gauche, Diagnostic complet au centre (à maintenir pour lancer), Nettoyage complet à droite. Fiches produits dans « Autres outils ».",
-    "Diagnostic complet : écran noir où défilent les commandes de récolte (PowerShell, CIM, ipconfig, netsh, powercfg, journaux), puis Gestionnaire des tâches++ en plein écran.",
-    "Gestionnaire des tâches++ : configuration complète, historique des versions de Windows, sécurité, périphériques utiles et en erreur, stockage, réseau, événements, points d'attention.",
-    "Graphiques en direct sur 5 minutes (processeur, mémoire, disque, réseau) : au survol, les programmes responsables et la raison du pic ou du creux. Liste des programmes avec fin de tâche.",
-    "Tests et réparations avec les commandes de Windows : SFC, DISM, CHKDSK, vitesse du disque et de la mémoire, test de la mémoire, batterie, réseau, énergie. Export du rapport.",
-    "Nettoyage complet : CrystalDiskInfo (pause si un disque est en mauvais état), Defender hors ligne (reprise après redémarrage) et complet, ESET, Malwarebytes, AdwCleaner et Glary. Résumé final et désinstallation des outils à la demande."
+    "Diagnostic complet beaucoup plus rapide : commandes lancées en parallèle, délai court par commande, un programme bloqué est arrêté avec tous ses sous-processus (plus de blocage vers 45 %).",
+    "Console de récolte lisible : chaque commande s'affiche avec son résultat et sa durée ; le bandeau montre le temps écoulé et les commandes en cours.",
+    "Gestionnaire des tâches++ regroupé en 4 onglets : Tableau de bord (points d'attention, l'essentiel, graphiques et programmes sur un seul écran), Fiche complète du PC, Santé du système, Mises à jour des logiciels.",
+    "Graphiques : un clic fige le graphique pour lire un pic tranquillement, un autre clic choisit un autre instant, « Reprendre le direct » (ou clic droit) relance.",
+    "Santé du système : réparation rapide (SFC + DISM), analyse SFC, contrôle et réparation DISM, CHKDSK, fichiers temporaires, nettoyage de disque, tests du disque, de la mémoire, de la batterie et du réseau.",
+    "Mises à jour des logiciels : recherche winget, sélection ou mise à jour de tout en un clic.",
+    "« Enregistrer la fiche du PC » : un fichier clair au nom du PC dans le dossier « Fiches PC » de la clé, ouvert dans l'Explorateur.",
+    "Accueil : rangée d'outils rapides sous les tuiles (Santé du système, Mises à jour, Fichiers temporaires, Nettoyage disque, Fiches produits).",
+    "Thème unique sombre et plus profond, avec animations douces ; le réglage clair/sombre est retiré."
   ],
-  "sha256": "9c9790af8a5c9ab4ce05b132a87f91afaecadd561c7be355f98178cddfb538f6"
+  "sha256": "8e80cd7f0fbd10987040dbb5c4541c3d968482a6ba4b5a5dea5694ed059e2da6"
 }
