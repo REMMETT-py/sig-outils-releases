@@ -1,13 +1,9 @@
 {
-  "version": "2.4",
+  "version": "2.5",
   "nouveautes": [
-    "Nettoyage complet plus rapide : l'analyse complète de Defender tourne en fond pendant ESET, AdwCleaner et Glary ; Malwarebytes passe après (il peut désactiver Defender).",
-    "Corrigé : après le redémarrage de Defender hors ligne, l'analyse complète de Defender n'était plus lancée (version 2.3).",
-    "Nettoyage complet, dernière étape « Navigateurs » : vous choisissez d'effacer l'historique et quelles extensions retirer (Chrome, Edge, Brave, Vivaldi, Opera, Firefox). Mots de passe, favoris, connexions et formulaires sont gardés.",
-    "Contrôle du PC : « Réparer le disque » (CHKDSK /r au redémarrage, toutes langues de Windows) et « Ouvrir CrystalDiskInfo ».",
-    "Contrôle du PC : « Optimisation HDD » (SysMain, indexation, télémétrie, services inutiles, programmes au démarrage, arrière-plan, widgets, P2P, défragmentation, WinSxS, performances, effets visuels), avec point de restauration et bouton « Rétablir ».",
-    "Diagnostic : bouton « Santé des disques » (résultat ajouté à la fiche du PC).",
-    "Envoi des rapports par mail en un clic (préparation, nettoyage, diagnostic) : nom du client et du PC dans l'objet, rapport complet dans le mail et en pièce jointe. Adresse enregistrée sur la clé."
+    "Contrôle du PC : chaque carte affiche sa réponse une fois terminée, en couleur : BON, À SURVEILLER ou PROBLÈME, avec une phrase claire (ex. « Lecture 118 Mo/s : disque dur normal, un SSD rendrait le PC 3 à 5 fois plus rapide »).",
+    "Vitesse du disque, vitesse de la mémoire, SFC, DISM, CHKDSK, test réseau, énergie, santé des disques, nettoyages et optimisation : verdicts lisibles (sorties Windows en français ou en anglais).",
+    "Détail technique déplacé en bas, sur toute la largeur."
   ],
-  "sha256": "2199432061f8ccbb67c337707465e006ced2bbb0de7f716881d96bab8aa9a796"
+  "sha256": "47c7474f19061b72c5d653a80b129a5995afbe3eb0da2ae676394d7f6bcab15f"
 }
