@@ -1,9 +1,8 @@
 {
-  "version": "1.3",
+  "version": "1.4",
   "nouveautes": [
-    "Barre des tâches : seulement Chrome, Éteindre et ASSISTANCE. Le robot lit ce qui est épinglé, retire le reste, épingle ce qui manque et revérifie : plus de va-et-vient.",
-    "Acrobat : les composants Visual C++ manquants sont installés avant lui, ce qui supprime l’erreur « configuration côte-à-côte incorrecte ».",
-    "Acrobat : si une erreur de démarrage apparaît, elle est fermée tout de suite, Visual C++ est réparé et un nouvel essai est fait (plus d’attente de 45 s pour rien)."
+    "Barre des tâches : l’Explorateur de fichiers et le Microsoft Store restent ; Chrome, ASSISTANCE et Éteindre sont ajoutés ; le reste (Edge, LibreOffice, VLC, Acrobat…) est retiré.",
+    "ASSISTANCE et Éteindre : épinglés directement par la commande de Windows, sans souris, donc sans va-et-vient et sans toucher à Éteindre. La souris ne sert plus qu’une fois en secours, avec un détail dans le journal."
   ],
-  "sha256": "c73e1d35e9bdf787a7d486b8803c116d898254aad0fcbffbf4d299ec48db568b"
+  "sha256": "ed148f04dc17c3fca7b96ff4e85ef1299d52dd2356c7ce2cc5718112e80713a1"
 }
