@@ -1,9 +1,8 @@
 {
-  "version": "1.8",
+  "version": "1.9",
   "nouveautes": [
-    "Barre des tâches : nouvelle méthode d’épinglage. SIG Outils écrit directement dans la liste d’épinglage interne de Windows, celle qu’utilise l’Explorateur. Plus de clic, de menu ni de recherche.",
-    "L’épingleur travaille caché, au nom de l’utilisateur, pendant que le bureau se range : aucune attente en plus. Chaque élément est vérifié et le résultat est noté dans le journal.",
-    "Anciennes méthodes retirées : clic droit sur le bureau, recherche Windows, commande du menu contextuel."
+    "ASSISTANCE et Éteindre : Windows 11 (25H2) réserve leur épinglage dans la barre des tâches à l’utilisateur. À la fin, une petite bulle sous les icônes montre les 3 clics à faire, coche chaque icône dès qu’elle est épinglée et se ferme toute seule.",
+    "Plus aucune tentative automatique d’épingler ASSISTANCE et Éteindre : fini les va-et-vient et les attentes."
   ],
-  "sha256": "67fbcbc5f5a532c368220b8d00290884f3e4b2488bc6272fcb87a06fa652e3f2"
+  "sha256": "7da75d3bba8b3b5e18f4fa389c0f5b188292c6676c6bcc4ff83da1f6df69ce1c"
 }
