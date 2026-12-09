@@ -1,8 +1,10 @@
 {
-  "version": "1.4",
+  "version": "1.5",
   "nouveautes": [
-    "Barre des tâches : l’Explorateur de fichiers et le Microsoft Store restent ; Chrome, ASSISTANCE et Éteindre sont ajoutés ; le reste (Edge, LibreOffice, VLC, Acrobat…) est retiré.",
-    "ASSISTANCE et Éteindre : épinglés directement par la commande de Windows, sans souris, donc sans va-et-vient et sans toucher à Éteindre. La souris ne sert plus qu’une fois en secours, avec un détail dans le journal."
+    "Barre des tâches : l’Explorateur de fichiers et le Microsoft Store ne sont plus jamais retirés, et sont remis s’ils manquent.",
+    "Barre des tâches : seuls Edge, LibreOffice, VLC et Acrobat peuvent être retirés ; rien d’autre n’est touché.",
+    "ASSISTANCE et Éteindre : épinglés tous d’un coup sans souris ; la souris ne sert qu’en dernier secours.",
+    "Barre des tâches plus rapide : moins d’attentes, 2 vérifications au lieu de 3."
   ],
-  "sha256": "ed148f04dc17c3fca7b96ff4e85ef1299d52dd2356c7ce2cc5718112e80713a1"
+  "sha256": "7d54fe5459b33f3830c4b051564757999b4068cc5f0dcf940e2fa1e1bbd7c457"
 }
