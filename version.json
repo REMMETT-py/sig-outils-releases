@@ -1,8 +1,10 @@
 {
-  "version": "1.9",
+  "version": "1.10",
   "nouveautes": [
-    "ASSISTANCE et Éteindre : Windows 11 (25H2) réserve leur épinglage dans la barre des tâches à l’utilisateur. À la fin, une petite bulle sous les icônes montre les 3 clics à faire, coche chaque icône dès qu’elle est épinglée et se ferme toute seule.",
-    "Plus aucune tentative automatique d’épingler ASSISTANCE et Éteindre : fini les va-et-vient et les attentes."
+    "Barre des tâches : nouvelle méthode, celle d’une personne. Chaque élément est ouvert un instant, puis le robot fait un clic droit sur son bouton et « Épingler à la barre des tâches ».",
+    "ASSISTANCE et Éteindre : SIG Outils fabrique deux petits lanceurs, avec la même icône que sur le bureau, qui peuvent être épinglés. Pendant l’épinglage, Éteindre ne peut jamais éteindre le PC (mode sans action de 90 s).",
+    "L’Explorateur, le Store et Chrome sont remis de la même façon s’ils manquent. Seuls Edge, LibreOffice, VLC et Acrobat sont retirés.",
+    "Bulle d’aide à l’épinglage retirée."
   ],
-  "sha256": "7da75d3bba8b3b5e18f4fa389c0f5b188292c6676c6bcc4ff83da1f6df69ce1c"
+  "sha256": "10807ac509d3251008f76accb09be24cfe772058060944d32608f21ba90fe69a"
 }
