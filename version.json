@@ -1,15 +1,9 @@
 {
-  "version": "2.1",
+  "version": "2.2",
   "nouveautes": [
-    "Diagnostic complet beaucoup plus rapide : commandes lancées en parallèle, délai court par commande, un programme bloqué est arrêté avec tous ses sous-processus (plus de blocage vers 45 %).",
-    "Console de récolte lisible : chaque commande s'affiche avec son résultat et sa durée ; le bandeau montre le temps écoulé et les commandes en cours.",
-    "Gestionnaire des tâches++ regroupé en 4 onglets : Tableau de bord (points d'attention, l'essentiel, graphiques et programmes sur un seul écran), Fiche complète du PC, Santé du système, Mises à jour des logiciels.",
-    "Graphiques : un clic fige le graphique pour lire un pic tranquillement, un autre clic choisit un autre instant, « Reprendre le direct » (ou clic droit) relance.",
-    "Santé du système : réparation rapide (SFC + DISM), analyse SFC, contrôle et réparation DISM, CHKDSK, fichiers temporaires, nettoyage de disque, tests du disque, de la mémoire, de la batterie et du réseau.",
-    "Mises à jour des logiciels : recherche winget, sélection ou mise à jour de tout en un clic.",
-    "« Enregistrer la fiche du PC » : un fichier clair au nom du PC dans le dossier « Fiches PC » de la clé, ouvert dans l'Explorateur.",
-    "Accueil : rangée d'outils rapides sous les tuiles (Santé du système, Mises à jour, Fichiers temporaires, Nettoyage disque, Fiches produits).",
-    "Thème unique sombre et plus profond, avec animations douces ; le réglage clair/sombre est retiré."
+    "Accueil : outils redessinés en 3 cartes claires (Santé du système, Mises à jour, Fiches produits), chacune avec son propre rôle.",
+    "Fichiers temporaires et Nettoyage de disque restent dans Santé du système (un seul endroit).",
+    "Santé du système et Mises à jour s'ouvrent chacun dans sa propre fenêtre, avec son titre, sans menu en double."
   ],
-  "sha256": "8e80cd7f0fbd10987040dbb5c4541c3d968482a6ba4b5a5dea5694ed059e2da6"
+  "sha256": "5fc26919d417ab4843dd853d4fc2a68997a6529bd17e6f26a03e0ff56773d2f3"
 }
