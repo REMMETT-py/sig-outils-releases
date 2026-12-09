@@ -1,12 +1,9 @@
 {
-  "version": "1.2",
+  "version": "1.3",
   "nouveautes": [
-    "Sécurité : la signature numérique de chaque installateur est vérifiée avant de le lancer ; un fichier modifié est refusé.",
-    "Fiches produits : une fiche modifiée n’est plus jamais perdue, l’application propose de l’enregistrer avant de changer de fiche ou de fermer.",
-    "Fiches produits : changer de type de produit garde la marque, le modèle et les autres champs communs.",
-    "Fiches produits : enregistrement fiable sur toutes les clés USB (FAT32, exFAT) et A4 choisi sur l’imprimante sélectionnée.",
-    "Redémarrer : la reprise retrouve la clé même si sa lettre change, et ne reste jamais plus de 2 jours sur le PC du client.",
-    "Préparation : Chrome ou Acrobat ne peuvent plus s’ouvrir en boucle si leur premier lancement échoue pendant les téléchargements."
+    "Barre des tâches : seulement Chrome, Éteindre et ASSISTANCE. Le robot lit ce qui est épinglé, retire le reste, épingle ce qui manque et revérifie : plus de va-et-vient.",
+    "Acrobat : les composants Visual C++ manquants sont installés avant lui, ce qui supprime l’erreur « configuration côte-à-côte incorrecte ».",
+    "Acrobat : si une erreur de démarrage apparaît, elle est fermée tout de suite, Visual C++ est réparé et un nouvel essai est fait (plus d’attente de 45 s pour rien)."
   ],
-  "sha256": "93d841ded17858c4a8a85055ba3f3d4aeea57f22836adbb323a48505486b77c7"
+  "sha256": "c73e1d35e9bdf787a7d486b8803c116d898254aad0fcbffbf4d299ec48db568b"
 }
