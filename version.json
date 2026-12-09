@@ -1,9 +1,10 @@
 {
-  "version": "2.6",
+  "version": "2.7",
   "nouveautes": [
-    "Contrôle du PC : bouton « Envoyer par mail ». Vous cochez les résultats à envoyer (seulement les contrôles déjà faits sur ce PC), le résumé du PC et la fiche complète : un seul mail clair avec bilan, résultats du plus grave au moins grave, puis le PC.",
-    "Les résultats des contrôles sont gardés par PC sur la clé (dossier Fiches PC) : ils restent affichés sur les cartes après fermeture.",
-    "Nettoyage complet : flèche pour ranger le panneau en haut de l'écran pendant le nettoyage (comme la préparation). Il redescend tout seul quand votre choix est attendu et à la fin."
+    "Fiches produits : onglets « Étiquettes » et « Affiches A4 ».",
+    "Affiches A4 : modèles (fermeture exceptionnelle, congés, horaires, information, promotion, vierge), portrait ou paysage, titre, sous-titre, message, dates (« Du mardi 22 décembre au samedi 2 janvier 2027 inclus »), réouverture, pied de page.",
+    "Affiches : cadre SIG (bande bleu marine, liseré blanc, filet), couleur du titre, taille du texte, alignement, logo ; le texte s'ajuste tout seul à la feuille.",
+    "Affiches : aperçu A4 en direct identique à l'impression, impression A4 sans marge à régler, export PDF, enregistrement automatique sur la clé."
   ],
-  "sha256": "97872e7d190a3233636159e416dd184955def67cfb60467e66bc243391440d7f"
+  "sha256": "83e236ea568173e1ea3e85ae527c1f2fdf43b57cd9d28ec7bdcb6d90f783b62b"
 }
