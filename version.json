@@ -1,18 +1,10 @@
 {
-  "version": "3.0",
+  "version": "3.1",
   "nouveautes": [
-    "Accueil : Préparation PC, Diagnostic complet (à maintenir pour lancer) et Nettoyage complet, puis Contrôle du PC, Mises à jour des logiciels et Fiches produits. Thème sombre unique, animations douces.",
-    "Diagnostic complet : récolte en 15 secondes maximum avec les seules commandes de Windows, puis Gestionnaire des tâches++ : tableau de bord (points d'attention, l'essentiel du PC, graphiques en direct, programmes avec fin de tâche) et fiche complète du PC.",
-    "Graphiques : un clic fige l'instant pour lire un pic et les programmes qui l'expliquent. Fiche du PC enregistrée sur la clé (dossier Fiches PC).",
-    "Contrôle du PC, disques : santé (CrystalDiskInfo), vitesse, vérification (CHKDSK /scan) et réparation (CHKDSK /r au redémarrage).",
-    "Contrôle du PC, Windows : réparation rapide, SFC, DISM, fichiers temporaires, nettoyage de disque ; matériel et réseau : test réseau, cache DNS, mémoire, batterie, énergie.",
-    "Contrôle du PC : chaque carte donne une réponse claire, BON, À SURVEILLER ou PROBLÈME, gardée par PC sur la clé.",
-    "Optimisation HDD : services inutiles, démarrage, arrière-plan, widgets, défragmentation, WinSxS, performances, effets visuels ; point de restauration avant et bouton « Rétablir ».",
-    "Mises à jour des logiciels : recherche avec winget, sélection ou tout mettre à jour.",
-    "Nettoyage complet : Defender hors ligne (reprise après redémarrage), Defender complet en fond pendant ESET, AdwCleaner et Glary, puis Malwarebytes, puis les navigateurs (historique et extensions au choix ; mots de passe et favoris gardés). Panneau repliable, résumé final, désinstallation des outils à la demande.",
-    "Envoi par mail en un clic : vous choisissez les résultats, le client et le PC sont dans l'objet, le rapport est clair. Adresse enregistrée une fois sur la clé.",
-    "Fiches produits : onglets Étiquettes et Affiches A4 (modèles, portrait ou paysage, cadre SIG, dates écrites en toutes lettres, impression et PDF). Nouvelle affiche vierge par défaut.",
-    "Corrigé : plus de plantage en changeant les listes déroulantes des fiches et des affiches ; l'analyse complète de Defender est bien lancée après Defender hors ligne."
+    "Au lancement, une nouvelle version s'affiche en plein écran avec ses nouveautés : « Mettre à jour maintenant » ou « Plus tard ». La recherche des mises à jour est toujours active.",
+    "Defender hors ligne : environnement de récupération activé si besoin, seconde méthode de lancement, redémarrage fait par SIG Outils si Windows ne le fait pas.",
+    "Defender complet : bonne version de Defender utilisée, mise à jour des définitions limitée à 5 min, durée écoulée affichée en direct ; un autre antivirus actif est nommé clairement.",
+    "Affiches : aperçu A4 stable, plus jamais coupé ni décalé."
   ],
-  "sha256": "0a01b5310a097c7005ab66edf48401073a4204adbd3e71a284e68a3180717cc5"
+  "sha256": "e766e2baa4dd3e9c677689d5c96620594ca1f1041e0721429c21dab86fb9aa9d"
 }
