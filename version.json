@@ -1,10 +1,9 @@
 {
-  "version": "1.7",
+  "version": "1.8",
   "nouveautes": [
-    "Barre des tâches : un petit assistant invisible épingle ASSISTANCE, Éteindre, Chrome, l’Explorateur et le Store au nom de l’utilisateur. Windows refuse d’épingler depuis un programme administrateur. L’assistant se ferme et s’efface tout seul, 6 s au plus.",
-    "Épinglage par la recherche : le bouton « options » est déplié quand Windows y cache « Épingler à la barre des tâches » (cas d’ASSISTANCE et d’Éteindre).",
-    "Fiches produits : barre de titre Windows remplacée par celle de SIG Outils (Réduire, Fermer), fenêtre déplaçable.",
-    "Fiches produits : thème clair ou sombre comme le reste de SIG Outils. La fiche imprimée reste blanche."
+    "Barre des tâches : nouvelle méthode d’épinglage. SIG Outils écrit directement dans la liste d’épinglage interne de Windows, celle qu’utilise l’Explorateur. Plus de clic, de menu ni de recherche.",
+    "L’épingleur travaille caché, au nom de l’utilisateur, pendant que le bureau se range : aucune attente en plus. Chaque élément est vérifié et le résultat est noté dans le journal.",
+    "Anciennes méthodes retirées : clic droit sur le bureau, recherche Windows, commande du menu contextuel."
   ],
-  "sha256": "fa5c8fe8762ea40eb476fb7e54b998045baf35f68a099e006dc5661814e52cf8"
+  "sha256": "67fbcbc5f5a532c368220b8d00290884f3e4b2488bc6272fcb87a06fa652e3f2"
 }
