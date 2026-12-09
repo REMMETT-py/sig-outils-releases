@@ -1,9 +1,13 @@
 {
-  "version": "2.3",
+  "version": "2.4",
   "nouveautes": [
-    "Entrée dans le Gestionnaire des tâches++ en 15 secondes maximum : toutes les commandes partent en même temps, chacune avec un délai court, et la récolte entière est plafonnée.",
-    "« Santé des disques » (CrystalDiskInfo) quitte le Nettoyage complet (7 étapes) et passe dans le Contrôle du PC.",
-    "Santé du système devient « Contrôle du PC » : cartes lisibles avec explication et durée visibles, résultats à droite, 4 groupes (Disques, Réparation de Windows, Nettoyage, Matériel et réseau)."
+    "Nettoyage complet plus rapide : l'analyse complète de Defender tourne en fond pendant ESET, AdwCleaner et Glary ; Malwarebytes passe après (il peut désactiver Defender).",
+    "Corrigé : après le redémarrage de Defender hors ligne, l'analyse complète de Defender n'était plus lancée (version 2.3).",
+    "Nettoyage complet, dernière étape « Navigateurs » : vous choisissez d'effacer l'historique et quelles extensions retirer (Chrome, Edge, Brave, Vivaldi, Opera, Firefox). Mots de passe, favoris, connexions et formulaires sont gardés.",
+    "Contrôle du PC : « Réparer le disque » (CHKDSK /r au redémarrage, toutes langues de Windows) et « Ouvrir CrystalDiskInfo ».",
+    "Contrôle du PC : « Optimisation HDD » (SysMain, indexation, télémétrie, services inutiles, programmes au démarrage, arrière-plan, widgets, P2P, défragmentation, WinSxS, performances, effets visuels), avec point de restauration et bouton « Rétablir ».",
+    "Diagnostic : bouton « Santé des disques » (résultat ajouté à la fiche du PC).",
+    "Envoi des rapports par mail en un clic (préparation, nettoyage, diagnostic) : nom du client et du PC dans l'objet, rapport complet dans le mail et en pièce jointe. Adresse enregistrée sur la clé."
   ],
-  "sha256": "757f3ab376e64ce72d055264ec6cb641372daa3a72580901db2751d5c1e77be4"
+  "sha256": "2199432061f8ccbb67c337707465e006ced2bbb0de7f716881d96bab8aa9a796"
 }
