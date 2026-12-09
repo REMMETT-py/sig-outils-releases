@@ -1,10 +1,11 @@
 {
-  "version": "1.5",
+  "version": "1.6",
   "nouveautes": [
-    "Barre des tâches : l’Explorateur de fichiers et le Microsoft Store ne sont plus jamais retirés, et sont remis s’ils manquent.",
-    "Barre des tâches : seuls Edge, LibreOffice, VLC et Acrobat peuvent être retirés ; rien d’autre n’est touché.",
-    "ASSISTANCE et Éteindre : épinglés tous d’un coup sans souris ; la souris ne sert qu’en dernier secours.",
-    "Barre des tâches plus rapide : moins d’attentes, 2 vérifications au lieu de 3."
+    "ASSISTANCE et Éteindre : raccourcis ajoutés au menu Démarrer, seul endroit d’où Windows accepte d’épingler. C’est ce qui bloquait leur épinglage.",
+    "Épinglage de secours sans coordonnées : recherche Windows puis bouton « Épingler à la barre des tâches ». Aucun clic sur le bureau, jamais la touche Entrée.",
+    "Effets du robot simplifiés : un halo bleu suit la souris, avec une onde au clic. Plus de flèches, de numéros ni de coordonnées. Plus léger, même en 4K ou sur plusieurs écrans.",
+    "Robot plus rapide : plus de pause avant chaque geste.",
+    "Fiches produits : tout tient sans défiler en 1280×720 et 1366×768."
   ],
-  "sha256": "7d54fe5459b33f3830c4b051564757999b4068cc5f0dcf940e2fa1e1bbd7c457"
+  "sha256": "966d811b47da63cefd956999e7670bc204c271c9fc9beccb0f79012240b833c3"
 }
