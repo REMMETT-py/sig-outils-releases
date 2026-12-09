@@ -1,10 +1,7 @@
 {
-  "version": "1.10",
+  "version": "1.11",
   "nouveautes": [
-    "Barre des tâches : nouvelle méthode, celle d’une personne. Chaque élément est ouvert un instant, puis le robot fait un clic droit sur son bouton et « Épingler à la barre des tâches ».",
-    "ASSISTANCE et Éteindre : SIG Outils fabrique deux petits lanceurs, avec la même icône que sur le bureau, qui peuvent être épinglés. Pendant l’épinglage, Éteindre ne peut jamais éteindre le PC (mode sans action de 90 s).",
-    "L’Explorateur, le Store et Chrome sont remis de la même façon s’ils manquent. Seuls Edge, LibreOffice, VLC et Acrobat sont retirés.",
-    "Bulle d’aide à l’épinglage retirée."
+    "Écran final : nouveau bouton « Lancer les mises à jour » en bas à gauche. Le robot clique « Tout télécharger et installer » dans Windows Update et « Tout mettre à jour » dans le Microsoft Store."
   ],
-  "sha256": "10807ac509d3251008f76accb09be24cfe772058060944d32608f21ba90fe69a"
+  "sha256": "f59bc2e4f180312129b6732097d7d9c285df07d9d9f0e30508cb2db6d87477ef"
 }
