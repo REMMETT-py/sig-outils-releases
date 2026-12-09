@@ -1,9 +1,9 @@
 {
-  "version": "2.5",
+  "version": "2.6",
   "nouveautes": [
-    "Contrôle du PC : chaque carte affiche sa réponse une fois terminée, en couleur : BON, À SURVEILLER ou PROBLÈME, avec une phrase claire (ex. « Lecture 118 Mo/s : disque dur normal, un SSD rendrait le PC 3 à 5 fois plus rapide »).",
-    "Vitesse du disque, vitesse de la mémoire, SFC, DISM, CHKDSK, test réseau, énergie, santé des disques, nettoyages et optimisation : verdicts lisibles (sorties Windows en français ou en anglais).",
-    "Détail technique déplacé en bas, sur toute la largeur."
+    "Contrôle du PC : bouton « Envoyer par mail ». Vous cochez les résultats à envoyer (seulement les contrôles déjà faits sur ce PC), le résumé du PC et la fiche complète : un seul mail clair avec bilan, résultats du plus grave au moins grave, puis le PC.",
+    "Les résultats des contrôles sont gardés par PC sur la clé (dossier Fiches PC) : ils restent affichés sur les cartes après fermeture.",
+    "Nettoyage complet : flèche pour ranger le panneau en haut de l'écran pendant le nettoyage (comme la préparation). Il redescend tout seul quand votre choix est attendu et à la fin."
   ],
-  "sha256": "47c7474f19061b72c5d653a80b129a5995afbe3eb0da2ae676394d7f6bcab15f"
+  "sha256": "97872e7d190a3233636159e416dd184955def67cfb60467e66bc243391440d7f"
 }
