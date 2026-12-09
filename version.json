@@ -1,11 +1,10 @@
 {
-  "version": "1.6",
+  "version": "1.7",
   "nouveautes": [
-    "ASSISTANCE et Éteindre : raccourcis ajoutés au menu Démarrer, seul endroit d’où Windows accepte d’épingler. C’est ce qui bloquait leur épinglage.",
-    "Épinglage de secours sans coordonnées : recherche Windows puis bouton « Épingler à la barre des tâches ». Aucun clic sur le bureau, jamais la touche Entrée.",
-    "Effets du robot simplifiés : un halo bleu suit la souris, avec une onde au clic. Plus de flèches, de numéros ni de coordonnées. Plus léger, même en 4K ou sur plusieurs écrans.",
-    "Robot plus rapide : plus de pause avant chaque geste.",
-    "Fiches produits : tout tient sans défiler en 1280×720 et 1366×768."
+    "Barre des tâches : un petit assistant invisible épingle ASSISTANCE, Éteindre, Chrome, l’Explorateur et le Store au nom de l’utilisateur. Windows refuse d’épingler depuis un programme administrateur. L’assistant se ferme et s’efface tout seul, 6 s au plus.",
+    "Épinglage par la recherche : le bouton « options » est déplié quand Windows y cache « Épingler à la barre des tâches » (cas d’ASSISTANCE et d’Éteindre).",
+    "Fiches produits : barre de titre Windows remplacée par celle de SIG Outils (Réduire, Fermer), fenêtre déplaçable.",
+    "Fiches produits : thème clair ou sombre comme le reste de SIG Outils. La fiche imprimée reste blanche."
   ],
-  "sha256": "966d811b47da63cefd956999e7670bc204c271c9fc9beccb0f79012240b833c3"
+  "sha256": "fa5c8fe8762ea40eb476fb7e54b998045baf35f68a099e006dc5661814e52cf8"
 }
