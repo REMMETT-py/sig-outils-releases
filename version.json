@@ -1,10 +1,10 @@
 {
-  "version": "3.1",
+  "version": "3.2",
   "nouveautes": [
-    "Au lancement, une nouvelle version s'affiche en plein écran avec ses nouveautés : « Mettre à jour maintenant » ou « Plus tard ». La recherche des mises à jour est toujours active.",
-    "Defender hors ligne : environnement de récupération activé si besoin, seconde méthode de lancement, redémarrage fait par SIG Outils si Windows ne le fait pas.",
-    "Defender complet : bonne version de Defender utilisée, mise à jour des définitions limitée à 5 min, durée écoulée affichée en direct ; un autre antivirus actif est nommé clairement.",
-    "Affiches : aperçu A4 stable, plus jamais coupé ni décalé."
+    "Nettoyage : le PC ne se met plus en veille pendant tout le nettoyage, même capot fermé (réglage d'origine remis à la fin, même après un arrêt brutal). Alerte si le portable est sur batterie.",
+    "Nettoyage : les délais des outils ne comptent que le temps où le PC est allumé ; une mise en veille ne fait plus échouer ESET, AdwCleaner ni Defender (code -1). Les mises en veille sont notées dans le compte rendu.",
+    "Nettoyage : Defender en fond seulement sur un SSD sans autre antivirus ; sur un disque dur, les analyses se font l'une après l'autre (plus rapide). Un autre antivirus installé (ex. Norton) est signalé.",
+    "Nettoyage : seconde tentative automatique pour AdwCleaner et Defender s'ils échouent ; ce qu'affichait la fenêtre d'un outil bloqué est noté ; chaque étape est isolée et celles non faites apparaissent dans le résumé."
   ],
-  "sha256": "e766e2baa4dd3e9c677689d5c96620594ca1f1041e0721429c21dab86fb9aa9d"
+  "sha256": "ee4c0c26ae082e0a69ccc04920a86ba1615cb7cc4272d2618901358c4fe02e1c"
 }
