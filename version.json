@@ -1,10 +1,9 @@
 {
-  "version": "3.2",
+  "version": "3.3",
   "nouveautes": [
-    "Nettoyage : le PC ne se met plus en veille pendant tout le nettoyage, même capot fermé (réglage d'origine remis à la fin, même après un arrêt brutal). Alerte si le portable est sur batterie.",
-    "Nettoyage : les délais des outils ne comptent que le temps où le PC est allumé ; une mise en veille ne fait plus échouer ESET, AdwCleaner ni Defender (code -1). Les mises en veille sont notées dans le compte rendu.",
-    "Nettoyage : Defender en fond seulement sur un SSD sans autre antivirus ; sur un disque dur, les analyses se font l'une après l'autre (plus rapide). Un autre antivirus installé (ex. Norton) est signalé.",
-    "Nettoyage : seconde tentative automatique pour AdwCleaner et Defender s'ils échouent ; ce qu'affichait la fenêtre d'un outil bloqué est noté ; chaque étape est isolée et celles non faites apparaissent dans le résumé."
+    "Nettoyage : vérifications avant de démarrer (Internet, espace disque, chargeur, clé USB, redémarrage en attente, autre antivirus) ; un point bloquant est signalé avant de perdre des heures.",
+    "Une erreur dans une tâche de fond est notée sans jamais fermer l'application.",
+    "Chaque version est testée écran par écran avant d'être publiée : une erreur bloque la publication."
   ],
-  "sha256": "ee4c0c26ae082e0a69ccc04920a86ba1615cb7cc4272d2618901358c4fe02e1c"
+  "sha256": "9a2d520235c6740ee04c9d9f499350a2168f10cddb30a376dd1eb67fc04dbaad"
 }
