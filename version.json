@@ -1,11 +1,9 @@
 {
-  "version": "4.0",
+  "version": "4.1",
   "nouveautes": [
-    "SIG devient deux applications sur la même clé : SIG Informatique (atelier) et SIG Administrateur (étiquettes produits et affiches A4, thème blanc et bleu).",
-    "Fichiers rangés par application : dossiers « SIG Informatique » et « SIG Administrateur » à côté des exécutables sur la clé ; dans Documents si l'application est copiée sur le PC.",
-    "Passage à la nouvelle organisation en un clic (« Réinstaller et ranger ») : fichiers déplacés sans perte, SIG Administrateur téléchargé automatiquement.",
-    "Nettoyage : un bouton jaune par antivirus tiers (ex. NORTON) pour le désinstaller avec son désinstalleur officiel, puis l'outil de suppression de l'éditeur s'il reste des traces.",
-    "Ouverture plus douce : les tuiles de l'accueil apparaissent l'une après l'autre."
+    "SIG Administrateur : thème sombre comme SIG Informatique, accueil avec deux grandes bannières (Étiquettes produits, Affiches A4), bouton Mises à jour retiré de l'accueil (toujours dans Paramètres).",
+    "Les étiquettes et les affiches s'ouvrent maintenant dans la fenêtre de SIG Administrateur, plus de seconde fenêtre. Bouton « Retour à l'accueil » dans le menu du studio.",
+    "Icônes distinctes : bleu marine pour SIG Informatique, orange pour SIG Administrateur."
   ],
-  "sha256": "82c2ac241463c724d863921dc378c13c7b95aa21f434a5aa122d9043c857504a"
+  "sha256": "040d18eb5b8c56db4d42952cfdc4081519daa9c382c764e97a322d068a0117cd"
 }
