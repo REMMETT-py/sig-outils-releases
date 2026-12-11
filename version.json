@@ -1,9 +1,16 @@
 {
-  "version": "5.6",
+  "version": "6.0",
   "nouveautes": [
-    "Nettoyage : SIG ne déplace et ne redimensionne plus jamais les fenêtres d'ESET, Malwarebytes et Glary (elles s'affichaient coupées en deux et plus rien ne marchait).",
-    "Nettoyage : plus de faux « fermé sans analyse ». Les outils sont reconnus par leur dossier (Malwarebytes 5 et ESET changent de programme au démarrage) ; une fenêtre absente 1 min 30 n'est plus jugée fermée trop vite, et un outil fermé avant son analyse est rouvert une fois.",
-    "Nettoyage : chaque outil est suivi sur son propre fil (un outil lent ne fige plus l'affichage) ; les clics du robot se font d'abord sans la souris, et jamais près du bouton Fermer."
+    "Nettoyage : plus rien ne reste bloqué. Dès que l'automatique est fini, le compte rendu est enregistré et « Valider le nettoyage » est disponible ; les clics qui restent sont une file « à vous », dans l'ordre que vous voulez.",
+    "Nettoyage : fini les faux « fermé sans analyse ». Un outil n'est jugé fermé que si son programme a disparu ; s'il est noté non fait alors que sa fenêtre est là, SIG reprend son suivi tout seul. « Réessayer » et « Passer » sur chaque carte.",
+    "Glary : la maintenance en 1 clic s'ouvre directement (plus d'écran d'essai gratuit), SIG coche les cases et lance la réparation. Le faux « 45 % » lu dans une publicité est corrigé.",
+    "ESET : SIG clique « Mettre à jour » lui-même. Bloqué plus de 10 min sur sa mise à jour : ESET est retéléchargé et rouvert, puis noté non fait au lieu d'attendre sans fin.",
+    "Téléchargements : chaque outil est essayé par plusieurs chemins, et peut être posé sur la clé (dossier « Ressources » puis « Outils » des Fichiers SIG) pour les PC sans Internet.",
+    "Carte orange = un clic vous attend : le nom exact du bouton est affiché, la fenêtre de l'outil passe devant (jamais déplacée). Sans personne au PC depuis 3 min, SIG clique lui-même.",
+    "Navigateurs : liste dans le panneau, un bouton « Ouvrir les extensions » par navigateur et « Nettoyer ». Plus de fenêtre qui bloque la fin ; seuls les navigateurs nettoyés sont fermés, proprement.",
+    "Redémarrage imprévu ou SIG relancé : le nettoyage reprend où il en était, sans refaire ce qui est fait.",
+    "« Valider » : Malwarebytes et Glary sont retirés en même temps, puis vérifiés. Un Malwarebytes ou un Glary que le client avait déjà est gardé.",
+    "Résumé : « Exporter le diagnostic » crée un zip (journal, écrans lus dans les outils) à renvoyer pour corriger SIG en une fois."
   ],
-  "sha256": "8b8287be9d7c41c15e68e7bc32a1fa5958a012b957babd4ca86ee771335fe4b6"
+  "sha256": "6ea35d164ea01e5f7b8e6066e74e7329090fd7cf6de6cf41d44358d8b3f48c7a"
 }
