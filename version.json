@@ -1,9 +1,7 @@
 {
-  "version": "4.1",
+  "version": "4.2",
   "nouveautes": [
-    "SIG Administrateur : thème sombre comme SIG Informatique, accueil avec deux grandes bannières (Étiquettes produits, Affiches A4), bouton Mises à jour retiré de l'accueil (toujours dans Paramètres).",
-    "Les étiquettes et les affiches s'ouvrent maintenant dans la fenêtre de SIG Administrateur, plus de seconde fenêtre. Bouton « Retour à l'accueil » dans le menu du studio.",
-    "Icônes distinctes : bleu marine pour SIG Informatique, orange pour SIG Administrateur."
+    "SIG Administrateur s'appelle maintenant SIG Administrative (fenêtres, accueil, messages, compte rendu)."
   ],
-  "sha256": "040d18eb5b8c56db4d42952cfdc4081519daa9c382c764e97a322d068a0117cd"
+  "sha256": "367458b6647484088b09869f5666c48697d31f0d0206383682bc9d120b3b2126"
 }
