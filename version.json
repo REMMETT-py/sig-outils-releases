@@ -1,7 +1,11 @@
 {
-  "version": "5.4",
+  "version": "5.5",
   "nouveautes": [
-    "Nettoyage, étape Outils : si le téléchargement d'AdwCleaner échoue, une seconde adresse officielle puis winget sont essayés avant d'abandonner."
+    "Nettoyage refait : Defender hors ligne puis Defender complet d'abord. Pendant ce temps, SIG télécharge les outils et fait AdwCleaner tout seul.",
+    "ESET, Malwarebytes et Glary s'ouvrent prêts à lancer, côte à côte, et le panneau se range en haut : 1 ou 2 clics par outil. SIG suit chacun en direct (en cours, %, fini, menaces) et note son résultat.",
+    "Petit son et carte orange quand un outil attend votre clic. Si personne ne touche le PC pendant 10 min (la nuit), SIG lance lui-même ce qui attend.",
+    "Bouton « Extensions » en haut, à tout moment : navigateurs du PC, ouverture de chacun sur sa page des extensions (ou tous côte à côte), historique et extensions à retirer.",
+    "À la fin, « Valider le nettoyage » remplace « Maintenir pour arrêter » et retire ESET, AdwCleaner, Malwarebytes et Glary du PC (quarantaines gardées)."
   ],
-  "sha256": "65cca3b0eb9d50d34b28e49507aba67e8fe553496268878a70afc61d94a78869"
+  "sha256": "062cdb4d841052db840a9fc0bf2d785c5f8e6819c21188a4450397bf960c4708"
 }
