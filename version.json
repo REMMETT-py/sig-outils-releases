@@ -1,7 +1,15 @@
 {
-  "version": "4.2",
+  "version": "5.0",
   "nouveautes": [
-    "SIG Administrateur s'appelle maintenant SIG Administrative (fenêtres, accueil, messages, compte rendu)."
+    "Une seule application, « Services Informatiques Guerchais » (SIG.exe) : à l'ouverture, choisissez l'espace Administrative (à gauche) ou Informatique (à droite). Une seule mise à jour pour tout.",
+    "Bouton « Changer d'espace » tout en haut du menu, pour revenir à l'écran de choix. Passages animés entre les écrans.",
+    "Nouveau bouton ^ en haut à droite : replie la fenêtre en une barre en haut de l'écran ; un clic sur la barre la déplie.",
+    "Tous les fichiers dans un seul dossier « Fichiers SIG » (sur la clé, ou dans Documents si SIG est copié sur le PC). Les anciennes versions sont regroupées toutes seules, sans rien perdre.",
+    "Espace Administrative : code de verrouillage à 4 ou 6 chiffres (Paramètres > Général), demandé avant d'entrer. Les chiffres ne s'affichent jamais ; le code est chiffré sur la clé.",
+    "Paramètres > Maintenance : « Réinitialiser SIG » remet tout à neuf, en gardant ou non les fiches produits et comptes rendus.",
+    "Désinstallation d'antivirus (ex. Norton) : résultat vérifié sur le PC (programme, services, fichiers) ; s'il reste quelque chose, l'outil officiel de l'éditeur est lancé. Après le redémarrage, SIG se rouvre tout seul et refait les vérifications.",
+    "Un antivirus déjà désinstallé mais encore affiché par Windows est retiré automatiquement. Bitdefender est maintenant reconnu.",
+    "Mise à jour : corrigé l'erreur « empreinte incorrecte »."
   ],
-  "sha256": "367458b6647484088b09869f5666c48697d31f0d0206383682bc9d120b3b2126"
+  "sha256": "65f9d5ab394f50cfca1e1ee8e93a41b44a45994043a176b0c8750a14bbe8fdca"
 }
