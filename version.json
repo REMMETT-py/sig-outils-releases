@@ -1,11 +1,7 @@
 {
-  "version": "5.3",
+  "version": "5.4",
   "nouveautes": [
-    "Nettoyage, Glary Utilities : coche maintenant lui-même les cases « Nettoyage des disques » et « Nettoyage des traces » (et registre, raccourcis, fichiers temporaires) avant de lancer l'analyse.",
-    "Nettoyage, Glary Utilities : plus de blocage sur l'écran d'essai gratuit (la version gratuite est gardée), et le bouton qui lance l'analyse est trouvé même si son nom change selon la version.",
-    "Chaque étape passe à la suivante toute seule : un outil figé (ni processeur ni écran qui bouge) est fermé après 8 min (Glary), 25 min (ESET, AdwCleaner) ou 30 min (Malwarebytes). Délais maximum : Glary 25 min, AdwCleaner 25 min, Malwarebytes 2 h, ESET 3 h, Defender 6 h.",
-    "Navigateurs : si personne ne répond en 5 min, l'étape est passée sans rien modifier et le nettoyage se termine.",
-    "Si Glary reste 75 s sur le même écran, la liste de ses boutons est notée dans le compte rendu du nettoyage."
+    "Nettoyage, étape Outils : si le téléchargement d'AdwCleaner échoue, une seconde adresse officielle puis winget sont essayés avant d'abandonner."
   ],
-  "sha256": "5b34f45dcf0d478e910eaf52d28fa28697ca24ac2754e69ba9b9afb116eccf31"
+  "sha256": "65cca3b0eb9d50d34b28e49507aba67e8fe553496268878a70afc61d94a78869"
 }
