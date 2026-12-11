@@ -1,12 +1,11 @@
 {
-  "version": "5.1",
+  "version": "5.2",
   "nouveautes": [
-    "Espace Administratif : le code a maintenant une clé de secours à 10 chiffres, montrée une seule fois à la création. « Code oublié ? » dans la fenêtre du code la demande.",
-    "Paramètres > Maintenance > Données : sauvegarde de tous les réglages, fiches et comptes rendus dans un fichier .zip, et restauration sur n'importe quel PC.",
-    "Étiquettes et affiches : historique des impressions et des PDF, avec « Rouvrir » pour réimprimer. La recherche des fiches couvre maintenant tous leurs champs.",
-    "Espace Informatique : nouvelle page « Santé du PC » (antivirus, disque, version, dernier compte rendu).",
-    "Menus allégés : bouton « Réparer l'application » retiré (« Réinitialiser SIG » fait la même chose en mieux) ; l'historique des versions n'affiche que l'essentiel.",
-    "« Administrative » devient « Administratif » partout."
+    "Nettoyage : étape Outils jamais bloquée : téléchargement sans réponse relancé après 45 s, 15 min au plus pour l'étape, état de chaque outil en direct.",
+    "Nettoyage : ESET est retéléchargé neuf chaque jour. S'il reste bloqué sur sa propre mise à jour plus de 6 min, il est fermé et l'étape est passée : le nettoyage continue. Fini les heures d'attente pour rien.",
+    "Nettoyage : chaque outil affiche en direct ce qu'il fait, depuis combien de temps, et s'il travaille (processeur). Après 3 min sans activité, la ligne passe en orange. Visible aussi quand le panneau est replié.",
+    "Clé USB : on peut la retirer pendant une préparation ou un nettoyage. SIG reste en mémoire, se relance après un redémarrage même sans la clé, et range les comptes rendus sur la clé au prochain branchement.",
+    "Santé du PC : mémoire vive, batterie et durée depuis le dernier démarrage ajoutées, tout sur une seule page."
   ],
-  "sha256": "4e804d2966628dfdd6311cb9b2092be1d2be18c18211d44d8f0240c38196326a"
+  "sha256": "a02287248ce03f0cd8ff1ef3d06a816fc3ee0d4db6a12331c140c3a18ba88db8"
 }
