@@ -1,11 +1,9 @@
 {
-  "version": "5.5",
+  "version": "5.6",
   "nouveautes": [
-    "Nettoyage refait : Defender hors ligne puis Defender complet d'abord. Pendant ce temps, SIG télécharge les outils et fait AdwCleaner tout seul.",
-    "ESET, Malwarebytes et Glary s'ouvrent prêts à lancer, côte à côte, et le panneau se range en haut : 1 ou 2 clics par outil. SIG suit chacun en direct (en cours, %, fini, menaces) et note son résultat.",
-    "Petit son et carte orange quand un outil attend votre clic. Si personne ne touche le PC pendant 10 min (la nuit), SIG lance lui-même ce qui attend.",
-    "Bouton « Extensions » en haut, à tout moment : navigateurs du PC, ouverture de chacun sur sa page des extensions (ou tous côte à côte), historique et extensions à retirer.",
-    "À la fin, « Valider le nettoyage » remplace « Maintenir pour arrêter » et retire ESET, AdwCleaner, Malwarebytes et Glary du PC (quarantaines gardées)."
+    "Nettoyage : SIG ne déplace et ne redimensionne plus jamais les fenêtres d'ESET, Malwarebytes et Glary (elles s'affichaient coupées en deux et plus rien ne marchait).",
+    "Nettoyage : plus de faux « fermé sans analyse ». Les outils sont reconnus par leur dossier (Malwarebytes 5 et ESET changent de programme au démarrage) ; une fenêtre absente 1 min 30 n'est plus jugée fermée trop vite, et un outil fermé avant son analyse est rouvert une fois.",
+    "Nettoyage : chaque outil est suivi sur son propre fil (un outil lent ne fige plus l'affichage) ; les clics du robot se font d'abord sans la souris, et jamais près du bouton Fermer."
   ],
-  "sha256": "062cdb4d841052db840a9fc0bf2d785c5f8e6819c21188a4450397bf960c4708"
+  "sha256": "8b8287be9d7c41c15e68e7bc32a1fa5958a012b957babd4ca86ee771335fe4b6"
 }
