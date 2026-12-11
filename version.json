@@ -1,11 +1,11 @@
 {
-  "version": "5.2",
+  "version": "5.3",
   "nouveautes": [
-    "Nettoyage : étape Outils jamais bloquée : téléchargement sans réponse relancé après 45 s, 15 min au plus pour l'étape, état de chaque outil en direct.",
-    "Nettoyage : ESET est retéléchargé neuf chaque jour. S'il reste bloqué sur sa propre mise à jour plus de 6 min, il est fermé et l'étape est passée : le nettoyage continue. Fini les heures d'attente pour rien.",
-    "Nettoyage : chaque outil affiche en direct ce qu'il fait, depuis combien de temps, et s'il travaille (processeur). Après 3 min sans activité, la ligne passe en orange. Visible aussi quand le panneau est replié.",
-    "Clé USB : on peut la retirer pendant une préparation ou un nettoyage. SIG reste en mémoire, se relance après un redémarrage même sans la clé, et range les comptes rendus sur la clé au prochain branchement.",
-    "Santé du PC : mémoire vive, batterie et durée depuis le dernier démarrage ajoutées, tout sur une seule page."
+    "Nettoyage, Glary Utilities : coche maintenant lui-même les cases « Nettoyage des disques » et « Nettoyage des traces » (et registre, raccourcis, fichiers temporaires) avant de lancer l'analyse.",
+    "Nettoyage, Glary Utilities : plus de blocage sur l'écran d'essai gratuit (la version gratuite est gardée), et le bouton qui lance l'analyse est trouvé même si son nom change selon la version.",
+    "Chaque étape passe à la suivante toute seule : un outil figé (ni processeur ni écran qui bouge) est fermé après 8 min (Glary), 25 min (ESET, AdwCleaner) ou 30 min (Malwarebytes). Délais maximum : Glary 25 min, AdwCleaner 25 min, Malwarebytes 2 h, ESET 3 h, Defender 6 h.",
+    "Navigateurs : si personne ne répond en 5 min, l'étape est passée sans rien modifier et le nettoyage se termine.",
+    "Si Glary reste 75 s sur le même écran, la liste de ses boutons est notée dans le compte rendu du nettoyage."
   ],
-  "sha256": "a02287248ce03f0cd8ff1ef3d06a816fc3ee0d4db6a12331c140c3a18ba88db8"
+  "sha256": "5b34f45dcf0d478e910eaf52d28fa28697ca24ac2754e69ba9b9afb116eccf31"
 }
