@@ -1,9 +1,11 @@
 {
-  "version": "3.3",
+  "version": "4.0",
   "nouveautes": [
-    "Nettoyage : vérifications avant de démarrer (Internet, espace disque, chargeur, clé USB, redémarrage en attente, autre antivirus) ; un point bloquant est signalé avant de perdre des heures.",
-    "Une erreur dans une tâche de fond est notée sans jamais fermer l'application.",
-    "Chaque version est testée écran par écran avant d'être publiée : une erreur bloque la publication."
+    "SIG devient deux applications sur la même clé : SIG Informatique (atelier) et SIG Administrateur (étiquettes produits et affiches A4, thème blanc et bleu).",
+    "Fichiers rangés par application : dossiers « SIG Informatique » et « SIG Administrateur » à côté des exécutables sur la clé ; dans Documents si l'application est copiée sur le PC.",
+    "Passage à la nouvelle organisation en un clic (« Réinstaller et ranger ») : fichiers déplacés sans perte, SIG Administrateur téléchargé automatiquement.",
+    "Nettoyage : un bouton jaune par antivirus tiers (ex. NORTON) pour le désinstaller avec son désinstalleur officiel, puis l'outil de suppression de l'éditeur s'il reste des traces.",
+    "Ouverture plus douce : les tuiles de l'accueil apparaissent l'une après l'autre."
   ],
-  "sha256": "9a2d520235c6740ee04c9d9f499350a2168f10cddb30a376dd1eb67fc04dbaad"
+  "sha256": "82c2ac241463c724d863921dc378c13c7b95aa21f434a5aa122d9043c857504a"
 }
