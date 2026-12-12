@@ -1,14 +1,15 @@
 {
-  "version": "7.0",
+  "version": "8.0",
   "nouveautes": [
-    "Nouveau « Nettoyage rapide » : un clic, aucune fenêtre d'outil. Point de restauration, Defender (analyse vérifiée), AdwCleaner, fichiers inutiles, programmes au démarrage. 10 à 20 min. Option « Analyse approfondie » (Microsoft Safety Scanner).",
-    "Le nettoyage complet automatique est retiré : il restait bloqué sur les outils à fenêtres.",
-    "Nettoyage manuel refait : cochez ce que vous voulez, lancez. ZHPCleaner et RogueKiller ajoutés. Chaque outil indique s'il est déjà sur le PC, avec « Désinstaller » ou « Garder après ».",
-    "Le résultat s'écrit sur chaque carte (BON, À VÉRIFIER, PROBLÈME) et reste sur la clé pour ce PC.",
-    "Accueil : Diagnostic à gauche (tests uniquement), Réparation à droite (SFC, DISM, réseau, CHKDSK, Windows Update, logiciels).",
-    "Comptes rendus : un aperçu modifiable avant chaque envoi, avec un interrupteur par section, pour toutes les fonctions.",
-    "SIG s'ouvre en plein écran. Le bouton « réduire » le replie en barre en haut de l'écran, avec l'état du nettoyage en direct. Pareil dans l'espace Administratif.",
-    "Affiches A4 : police, cadre, couleur du cadre, fond teinté, encadré mis en avant, alignement à droite, taille du logo, pied de page. « Enregistrer comme modèle » garde vos affiches sur la clé."
+    "Nouvelle interface : couleurs, boutons et cartes harmonisés partout, thème clair, sombre ou « Système », animations douces (coupées si Windows les désactive).",
+    "Barre de titre avec le chemin de la page, menu de gauche groupé et repliable (automatique sur petit écran), barre d'état en bas : PC, Windows, Internet, intervention en cours.",
+    "Accueil en tableau de bord : les 4 actions, la fiche du PC, la dernière intervention sur ce PC et les derniers comptes rendus.",
+    "Une seule console pour tout SIG : heure sur chaque ligne, couleurs par niveau, recherche (Ctrl+F), « Copier tout », « Enregistrer », « Revenir en bas ».",
+    "Nettoyage rapide : étapes en liste avec leur durée et console à droite. Nettoyage manuel : liste dense, barre « Lancer » fixe en bas.",
+    "Nouvelle page « Comptes rendus » : recherche, filtre « Ce PC », ouverture et envoi par mail. L'aperçu du mail montre l'en-tête et le verdict.",
+    "Affiches A4 : réglages en sections repliables, aperçu plus grand avec zoom (Ctrl + molette, glisser pour déplacer).",
+    "Nouveau : « Cartes à imprimer ». Carte avis Google avec QR code et carte remise partenaire Phoner, 10 cartes par feuille A4 avec traits de coupe, impression et PDF.",
+    "Préparation PC : LibreOffice s'installe plus vite (installation MSI rapide, passe en priorité) et le journal indique les temps de téléchargement et d'installation."
   ],
-  "sha256": "68a501352b434bcf28f519f6bb744c973f82050cf5e30bd32ad5dfb75a3be820"
+  "sha256": "4e55065242f0b32bb20dc3e63c813548d9636dcfcbb057d0bb08ff6c10c4d9f6"
 }
