@@ -1,14 +1,14 @@
 {
-  "version": "6.1",
+  "version": "7.0",
   "nouveautes": [
-    "Defender complet vérifié : SIG contrôle que le moteur de Defender travaille vraiment ; 15 min sans activité, il relance par la méthode de Sécurité Windows, et la fin est confirmée par Defender. « Passer » sur sa pastille (et sur Windows Update).",
-    "Le mot « atelier » est remplacé par « maintenance » partout.",
-    "ESET : fini le faux « fermé avant la fin ». L'écran de résultat sans menace est reconnu, et si ESET est fermé, SIG lit son journal avant de conclure.",
-    "Nouveau « Nettoyage manuel » (à la place de Contrôle du PC sur l'accueil) : l'état de chaque étape sur ce PC, et chaque étape refaite seule en un clic.",
-    "Windows Update : les mises à jour importantes (jamais les facultatives ni les pilotes) s'installent à la fin du nettoyage, sans redémarrage automatique. Aussi en manuel et dans Contrôle du PC.",
-    "Contrôle du PC : cartes regroupées sur un écran, nouvelle « Réparation réseau » (Winsock, IP, pare-feu, proxy, DNS, nouvelle adresse IP).",
-    "Console plus lisible : molette, barre et touches pour remonter sans être ramené en bas ; clic droit pour tout copier.",
-    "Préparation PC : attend jusqu'à 3 min que le Wi-Fi ou le câble arrive, et installe les mises à jour importantes de Windows en fond."
+    "Nouveau « Nettoyage rapide » : un clic, aucune fenêtre d'outil. Point de restauration, Defender (analyse vérifiée), AdwCleaner, fichiers inutiles, programmes au démarrage. 10 à 20 min. Option « Analyse approfondie » (Microsoft Safety Scanner).",
+    "Le nettoyage complet automatique est retiré : il restait bloqué sur les outils à fenêtres.",
+    "Nettoyage manuel refait : cochez ce que vous voulez, lancez. ZHPCleaner et RogueKiller ajoutés. Chaque outil indique s'il est déjà sur le PC, avec « Désinstaller » ou « Garder après ».",
+    "Le résultat s'écrit sur chaque carte (BON, À VÉRIFIER, PROBLÈME) et reste sur la clé pour ce PC.",
+    "Accueil : Diagnostic à gauche (tests uniquement), Réparation à droite (SFC, DISM, réseau, CHKDSK, Windows Update, logiciels).",
+    "Comptes rendus : un aperçu modifiable avant chaque envoi, avec un interrupteur par section, pour toutes les fonctions.",
+    "SIG s'ouvre en plein écran. Le bouton « réduire » le replie en barre en haut de l'écran, avec l'état du nettoyage en direct. Pareil dans l'espace Administratif.",
+    "Affiches A4 : police, cadre, couleur du cadre, fond teinté, encadré mis en avant, alignement à droite, taille du logo, pied de page. « Enregistrer comme modèle » garde vos affiches sur la clé."
   ],
-  "sha256": "22f79ba1f63dfeeac936c15dd0ac9f3a98bcd4cec38a5cb92f1c8d2b2fd67ebf"
+  "sha256": "68a501352b434bcf28f519f6bb744c973f82050cf5e30bd32ad5dfb75a3be820"
 }
