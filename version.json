@@ -1,15 +1,11 @@
 {
-  "version": "8.2",
+  "version": "8.3",
   "nouveautes": [
-    "Accueil : nouvelle case « Nettoyage complet ». Le nettoyage manuel y est rangé.",
-    "Nouveau « Contrôle des navigateurs » : sites qui envoient des notifications (interrupteur pour tout couper), extensions, moteur de recherche, page d'accueil, historique. Il signale aussi qui contrôle le navigateur et les menaces (extensions dangereuses, moteur détourné, raccourcis, proxy, hosts). Tout se corrige, avec ✓ ou ✗ pour chaque action.",
-    "Navigateurs : tous sont fermés de force avant un nettoyage, dans toutes les sessions. Chrome n'est plus oublié s'il était ouvert.",
-    "Démarrage : les programmes lancés avec Windows sont seulement listés, en pastilles dans le bandeau. Rien n'est modifié.",
-    "ZHPCleaner retiré de SIG (« Supprimer les outils du Bureau » l'efface s'il y est encore).",
-    "Outils du Bureau : les rapports de Malwarebytes, ESET et RogueKiller sont lus et cochent la carte. « Noter le résultat » sur chaque carte. Avant le compte rendu, SIG demande de cocher les outils faits.",
-    "Malwarebytes dans le compte rendu : résumé pour le client (menaces, quarantaine, éléments analysés, durée), puis chaque menace avec son type et son emplacement.",
-    "Nettoyage rapide plus sûr : chaque étape a une durée maximale. Un programme bloqué est arrêté (avec tout ce qu'il a lancé) et la suite continue.",
-    "Mises à jour des logiciels : chaque logiciel est fermé avant sa mise à jour (Acrobat, Chrome, Zoom…) et le téléchargement s'affiche. Au-delà de 25 min, la mise à jour est arrêtée et la suite continue. La version installée est vérifiée, avec un second essai si besoin et la raison de chaque échec."
+    "ASSISTANCE : nouveau TeamViewer QuickSupport personnalisé de SIG (version 15.85). Il remplace l'ancien sur le bureau du client et dans la barre des tâches.",
+    "Les clés reçoivent toutes seules le nouveau ASSISTANCE.exe (dossier Ressources) au lancement de SIG, empreinte vérifiée. La préparation le vérifie aussi avant de le copier."
   ],
-  "sha256": "7df7ceedd3e50d624fc96ef39a9e9bdb2d5c1ca4f8fdbc8a5f3e959a457de4f4"
+  "sha256": "808673d9dfcdb6fccf8496481d1f3dcda57cc9f0e914bf19512b101d984169bc",
+  "ressources": {
+    "ASSISTANCE.exe": "97b4cb980230304455186da3040c40ea00dfd2d3cd6c0775e92eb38c2176c2b3"
+  }
 }
