@@ -1,9 +1,15 @@
 {
-  "version": "8.1",
+  "version": "8.2",
   "nouveautes": [
-    "Nettoyage manuel : ESET, Malwarebytes, ZHPCleaner, RogueKiller et Glary sont posés sur le Bureau, tous en même temps. Plus d'installation qui reste bloquée.",
-    "Vous lancez l'outil vous-même depuis le Bureau (ou « Ouvrir » sur la carte).",
-    "« Supprimer les outils du Bureau » en haut de la page retire tout ce que SIG y a posé. « Garder après / Retirer après » disparaît."
+    "Accueil : nouvelle case « Nettoyage complet ». Le nettoyage manuel y est rangé.",
+    "Nouveau « Contrôle des navigateurs » : sites qui envoient des notifications (interrupteur pour tout couper), extensions, moteur de recherche, page d'accueil, historique. Il signale aussi qui contrôle le navigateur et les menaces (extensions dangereuses, moteur détourné, raccourcis, proxy, hosts). Tout se corrige, avec ✓ ou ✗ pour chaque action.",
+    "Navigateurs : tous sont fermés de force avant un nettoyage, dans toutes les sessions. Chrome n'est plus oublié s'il était ouvert.",
+    "Démarrage : les programmes lancés avec Windows sont seulement listés, en pastilles dans le bandeau. Rien n'est modifié.",
+    "ZHPCleaner retiré de SIG (« Supprimer les outils du Bureau » l'efface s'il y est encore).",
+    "Outils du Bureau : les rapports de Malwarebytes, ESET et RogueKiller sont lus et cochent la carte. « Noter le résultat » sur chaque carte. Avant le compte rendu, SIG demande de cocher les outils faits.",
+    "Malwarebytes dans le compte rendu : résumé pour le client (menaces, quarantaine, éléments analysés, durée), puis chaque menace avec son type et son emplacement.",
+    "Nettoyage rapide plus sûr : chaque étape a une durée maximale. Un programme bloqué est arrêté (avec tout ce qu'il a lancé) et la suite continue.",
+    "Mises à jour des logiciels : chaque logiciel est fermé avant sa mise à jour (Acrobat, Chrome, Zoom…) et le téléchargement s'affiche. Au-delà de 25 min, la mise à jour est arrêtée et la suite continue. La version installée est vérifiée, avec un second essai si besoin et la raison de chaque échec."
   ],
-  "sha256": "90f5a1f568bdb788d590fe311fa68e30f54b749d1821104d2e17d7bf67708e3b"
+  "sha256": "7df7ceedd3e50d624fc96ef39a9e9bdb2d5c1ca4f8fdbc8a5f3e959a457de4f4"
 }
