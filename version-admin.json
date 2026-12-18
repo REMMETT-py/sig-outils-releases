@@ -1,10 +1,11 @@
 {
-  "version": "8.3",
+  "version": "8.4",
   "nouveautes": [
-    "ASSISTANCE : nouveau TeamViewer QuickSupport personnalisé de SIG (version 15.85). Il remplace l'ancien sur le bureau du client et dans la barre des tâches.",
-    "Les clés reçoivent toutes seules le nouveau ASSISTANCE.exe (dossier Ressources) au lancement de SIG, empreinte vérifiée. La préparation le vérifie aussi avant de le copier."
+    "Nettoyage complet : le compte rendu s'enregistre tout seul sur la clé à chaque outil fini. Il apparaît dans « Comptes rendus » sans passer par « Compte rendu et mail ».",
+    "Tous les antivirus au format du compte rendu client, comme Malwarebytes : Defender (rapide, complète, hors ligne), AdwCleaner, Safety Scanner, ESET et RogueKiller. D'abord le résumé (menaces, traitées, éléments analysés, durée), puis chaque menace avec son nom, son type, son emplacement et ce qui a été fait.",
+    "Nettoyage rapide et Nettoyage complet : le fichier du compte rendu a une nouvelle partie « Menaces et détails » sous le résumé. Elle est reprise dans le mail envoyé depuis la page « Comptes rendus »."
   ],
-  "sha256": "808673d9dfcdb6fccf8496481d1f3dcda57cc9f0e914bf19512b101d984169bc",
+  "sha256": "a169bae3c4ef3a2817aa904ec18f0139f622ab13fd36f8a46f405948a56681a6",
   "ressources": {
     "ASSISTANCE.exe": "97b4cb980230304455186da3040c40ea00dfd2d3cd6c0775e92eb38c2176c2b3"
   }
